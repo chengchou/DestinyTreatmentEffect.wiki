@@ -10,7 +10,7 @@ The difference is due to the fact that bungie.net API provides service not only 
 __Step 1:__ Get an `apiKey`. 
 Bungie-Doc states "Every request requires an API key. To get an API key, register a new application at https://www.bungie.net/en/Application." 
 
-[Add BungieAPIKey Image here]
+[[https://github.com/chengchou/DestinyTreatmentEffect/blob/master/Img/BungieAPIKey.png|alt=BungieAPIKey]]
 
 __Step 2:__ Reading Bungie-Doc, we know that the API root path is 
 ```
@@ -19,7 +19,7 @@ https://www.bungie.net/Platform
 Copy-and-paste this url into browser, we will see the message saying that "Endpoint not found".
 If we scroll down Bungie-Doc, we will find a lot of endpoints (see the picture below for example). 
 
-[Add Endpoints Img]
+[[https://github.com/chengchou/DestinyTreatmentEffect/blob/master/Img/BungieEndpoints.png|alt=Endpoints]]
 
 Those white verbs `GET` and `POST` denote the requests for Bungie's API we can use `httr` package to make. Those yellow texts that look like file directories are directories to append after API root path. For example, we will use
 ```
