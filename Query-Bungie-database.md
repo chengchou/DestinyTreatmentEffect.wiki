@@ -17,3 +17,8 @@ unzip("man.zip")
 # Change file name
 file.rename(from = oldName, to = "Manifest.content")
 ```
+
+SQL with R
+
+- [Connecting a existing database](https://statkclee.github.io/R-ecology-lesson/06-r-and-sql.html)
+- [Query using dplyr](https://datacarpentry.org/R-ecology-lesson/05-r-and-databases.html)
