@@ -153,3 +153,9 @@ List of 6
 ```
 
 I wish to convert this nested list to data frame. So each column is one variable, such as `minutesPlayedTotal` and `level`. Of course, to distinguish between different characters, I rely on using the name of list.
+
+# Use `purrr::pluck` to extract data from JSON
+
+- Use `pluck` in simple list.
+- Use `pluck` and `map` to extract multiple deeper elements at once.
+- 
