@@ -158,4 +158,4 @@ I wish to convert this nested list to data frame. So each column is one variable
 
 - Use `pluck` in simple list.
 - Use `pluck` and `map` to extract multiple deeper elements at once.
-- 
+- `pluck` multiple values: https://github.com/tidyverse/purrr/issues/562
