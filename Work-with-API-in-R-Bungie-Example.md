@@ -81,7 +81,7 @@ r <- GET(
 Bungie-Doc states "every request requires an API key. To get an API key, register a new application at https://www.bungie.net/en/Application." 
 This step might be optional for other API. We need to the documentation to know that.
 
-<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/BungieAPIKey.png" width="48">
+<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/BungieAPIKey.png" width="150">
 
 ## Two verbs `GET` and `POST`.
 API is the interface for sending requests and obtaining information from a website, there are primarily four methods (which are usually called _verbs_) `GET`, `POST`, `PUT`, and `DELETE`.
@@ -140,7 +140,7 @@ Destiny2/{membershipType}/Profile/{destinyMembershipId}/Character/{characterId}/
 returns character information for the supplied character.
 To visit this endpoint, we must specify header parameters, path parameters, and query parameters.
 
-<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/Parameters.png" width="38">
+<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/Parameters.png" width="150">
 
 ### Two functions `modify_url` and `uri_param`
 We will use `httr::modify_url` to specify query parameters, and use [`uri_param`](https://gist.github.com/chengchou/1228307bb79f07583d79f4be8f60f1bd) to specify path parameters.
@@ -268,4 +268,4 @@ add_headers(Authorization = paste("Key", apiKey)
 
 This does not work with Bungie because of the wrong header. Bungie requires X-API-Key as headers
 
-<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/Header.png" width="48">
+<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/Header.png" width="150">
