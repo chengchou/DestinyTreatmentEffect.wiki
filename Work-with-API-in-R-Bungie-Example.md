@@ -268,4 +268,4 @@ add_headers(Authorization = paste("Key", apiKey)
 
 This does not work with Bungie because of the wrong header. Bungie requires X-API-Key as headers
 
-<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/Header.png" width="550">
+<img src="https://raw.githubusercontent.com/chengchou/DestinyTreatmentEffect/master/Img/Header.png" width="850">
